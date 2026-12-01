@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI 3Dマスコット</string>
+    <string name="accessibility_service_label">AI 3Dマスコット 画面読み取り</string>
+    <string name="accessibility_service_description">3Dマスコットをタップしたときだけ現在の画面を読み取り、AIによるアドバイスを生成するために使用します。</string>
+</resources>

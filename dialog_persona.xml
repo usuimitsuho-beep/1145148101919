@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="キャラクター名"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/editPersonaName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="例: ドロシー" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="あなたの呼び方"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/editPersonaUserCall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="例: 指揮官" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="キャラの一人称"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/editPersonaFirstPerson"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="例: 私" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="動きのタイプ"
+            android:textSize="12sp" />
+
+        <Spinner
+            android:id="@+id/spinnerMotionStyle"
+            android:layout_width="match_parent"
+            android:layout_height="44dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="性格・口調・振る舞いの指示（プロンプト）"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/editPersonaPrompt"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="top|start"
+            android:hint="例: 優雅で落ち着いた丁寧な口調で話し、画面を見て的確で優しいアドバイスをします。"
+            android:inputType="textMultiLine" />
+
+    </LinearLayout>
+</ScrollView>
